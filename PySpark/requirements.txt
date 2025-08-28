@@ -1,0 +1,51 @@
+pyspark>=3.5.0
+py4j>=0.10.9
+pandas>=2.0.0
+numpy>=1.24.0
+sqlalchemy>=2.0.0
+requests>=2.28.0
+psycopg2-binary>=2.9.0
+pymongo>=4.3.0
+openpyxl>=3.1.0
+lxml>=4.9.0
+boto3>=1.26.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+schedule>=1.2.0
+pyarrow>=14.0.0
+delta-spark>=3.0.0
+great-expectations>=0.18.0
+findspark>=2.0.1
+
+# Azure connectors
+azure-storage-blob>=12.19.0
+azure-storage-file-datalake>=12.14.0
+azure-identity>=1.15.0
+azure-keyvault-secrets>=4.7.0
+
+# GCP connectors
+google-cloud-storage>=2.12.0
+google-cloud-bigquery>=3.13.0
+google-cloud-datastore>=2.18.1
+google-auth>=2.24.0
+
+# Additional cloud connectors
+jaydebeapi>=1.2.3
+kafka-python>=2.0.2
+
+# Enterprise Data Warehouses
+snowflake-connector-python>=3.5.0
+snowflake-sqlalchemy>=1.5.0
+
+# Databricks connectors
+databricks-sql-connector>=3.0.0
+databricks-connect>=13.3.0
+
+# Apache Iceberg
+pyiceberg>=0.5.0
+
+# Advanced formats and protocols
+pyarrow>=14.0.0
+duckdb>=0.9.0
+polars>=0.20.0
